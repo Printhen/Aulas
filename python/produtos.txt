@@ -1,0 +1,4 @@
+1,leite,5
+2,farinha,25
+3,ovos,30
+4,açúcar,13
